@@ -26,7 +26,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `ANSI_ألوان` | `doctest.ANSIColors` | دالة |
 | `ASCII_فك_ترميز` | `codecs.ascii_decode` | دالة |
 | `C_طويل` | `ctypes.c_long` | دالة |
 | `C_قصير` | `ctypes.c_short` | دالة |
@@ -48,7 +47,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `L_ازح` | `ast.LShift` | دالة |
 | `MAP_نجمة` | `importlib_metadata.starmap` | دالة |
 | `رمز_NL_2` | `curses.nl` | دالة |
-| `POSIX_افتح_PT` | `os.posix_openpt` | دالة |
 | `POSIX_مسار` | `pathlib.PosixPath` | دالة |
 | `POSIX_ولّد` | `os.posix_spawn` | دالة |
 | `PY_ترجمة_شيفرة_رئيسي` | `py_compile.main` | دالة |
@@ -86,7 +84,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `UTF_7_فك_ترميز` | `codecs.utf_7_decode` | دالة |
 | `رمز_UUID_2` | `uuid.UUID` | دالة |
 | `UUID_بايتات_2` | `uuid.bytes_` | دالة |
-| `UUID_رئيسي` | `uuid.main` | دالة |
 | `UUID_عدد_صحيح_2` | `uuid.int_` | دالة |
 | `رمز_adler_32` | `zlib.adler32` | دالة |
 | `base64_ترميز` | `base64.encode` | دالة |
@@ -150,9 +147,7 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `أضف_حزمة_عمر_مسار` | `modulefinder.AddPackagePath` | دالة |
 | `أضف_دالة_إحصائيات` | `pstats.add_func_stats` | دالة |
 | `أضف_مُستدعية` | `pstats.add_callers` | دالة |
-| `أعد_التحميل_بيئة` | `os.reload_environ` | دالة |
 | `أعد_التسمية_متعدد` | `os.renames` | دالة |
-| `أفرغ_C_مكدس` | `faulthandler.dump_c_stack` | دالة |
 | `أفرغ_تتبع_الخطأ` | `faulthandler.dump_traceback` | دالة |
 | `أفرغ_تتبع_الخطأ_لاحقاً` | `faulthandler.dump_traceback_later` | دالة |
 | `ألغِ_أفرغ_تتبع_الخطأ_لاحقاً` | `faulthandler.cancel_dump_traceback_later` | دالة |
@@ -179,11 +174,9 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `إحصائيات_2` | `pstats.Stats` | دالة |
 | `إحصائيات_خطأ` | `statistics.StatisticsError` | دالة |
 | `إخراج_فحص` | `doctest.OutputChecker` | دالة |
-| `إدخال_إخراج_إصدار_معلومة` | `platform.IOSVersionInfo` | دالة |
 | `إدخال_نقاط` | `importlib_metadata.EntryPoints` | دالة |
 | `إدخال_نقاط_2` | `importlib_metadata.entry_points` | دالة |
 | `إدخال_نقطة` | `importlib_metadata.EntryPoint` | دالة |
-| `إرفاق_2` | `pdb.attach` | دالة |
 | `إسناد_3` | `ast.Assign` | دالة |
 | `إشارة_2_2` | `signal.signal` | دالة |
 | `إصدار_3_2` | `httpcore2.version` | دالة |
@@ -197,7 +190,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `إعداد_مسار_2` | `os.pathconf` | دالة |
 | `إعداد_نصي` | `os.confstr` | دالة |
 | `إعداد_نظام` | `os.sysconf` | دالة |
-| `إغلاق_2` | `pdb.closing` | دالة |
 | `إغلاق_سجّل` | `syslog.closelog` | دالة |
 | `إغلاق_متغير` | `inspect.ClosureVars` | دالة |
 | `إغلاق_مدى` | `os.closerange` | دالة |
@@ -236,7 +228,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `احصل_أصلي_معرف` | `threading.get_native_id` | دالة |
 | `احصل_احجب` | `os.get_blocking` | دالة |
 | `احصل_افتراضي_تحقق_مسارات` | `ssl.get_default_verify_paths` | دالة |
-| `احصل_افتراضي_خلفية` | `pdb.get_default_backend` | دالة |
 | `احصل_بروتوكول_اسم` | `ssl.get_protocol_name` | دالة |
 | `احصل_تصحيح` | `gc.get_debug` | دالة |
 | `احصل_تعليقات` | `inspect.get_annotations` | دالة |
@@ -254,11 +245,9 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `احصل_كائنات` | `gc.get_objects` | دالة |
 | `احصل_لهجة` | `csv.get_dialect` | دالة |
 | `احصل_مصدر_مقطع` | `ast.get_source_segment` | دالة |
-| `احصل_منفّذ` | `dis.get_executor` | دالة |
 | `احصل_مُحيل` | `gc.get_referrers` | دالة |
 | `احصل_نوع_تلميح` | `typing.get_type_hints` | دالة |
 | `احصل_يشتغل_حلقة` | `asyncio.get_running_loop` | دالة |
-| `احفظ_2_2` | `turtle.save` | دالة |
 | `احفظ_طرفية` | `curses.savetty` | دالة |
 | `اختبارات_وحدة_رئيسي` | `unittest.main` | دالة |
 | `اختبارات_وحدة_معزول_آسينيو_اختبر_حالة` | `unittest.IsolatedAsyncioTestCase` | دالة |
@@ -269,7 +258,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `اختبر_محمّل` | `unittest.TestLoader` | دالة |
 | `اختر_استطلع` | `select.poll` | دالة |
 | `اختيار_2` | `secrets.choice` | دالة |
-| `اخرج_مكدس_3` | `pdb.ExitStack` | دالة |
 | `اربط_رمزياً` | `os.symlink` | دالة |
 | `اربط_نص` | `ast.JoinedStr` | دالة |
 | `ارفع_2` | `ast.Raise` | دالة |
@@ -298,7 +286,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `اسم_مستعار_3` | `ast.alias` | دالة |
 | `اطبع_أخير` | `traceback.print_last` | دالة |
 | `اطبع_استثناء` | `traceback.print_exception` | دالة |
-| `اطبع_تعليمات` | `dis.print_instructions` | دالة |
 | `اطبع_سطر` | `ftplib.print_line` | دالة |
 | `اطبع_قائمة` | `traceback.print_list` | دالة |
 | `اطلب_2_2` | `httpcore2.Request` | دالة |
@@ -316,7 +303,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `افشل_بعد` | `anyio.fail_after` | دالة |
 | `افصل_2` | `turtle.split` | دالة |
 | `اقتل_حرف` | `curses.killchar` | دالة |
-| `اقرأ_إلى_2` | `os.readinto` | دالة |
 | `اقرأ_الرابط` | `os.readlink` | دالة |
 | `اكبح_3` | `importlib_metadata.suppress` | دالة |
 | `اكتمال_عبارة` | `sqlite3.complete_statement` | دالة |
@@ -347,7 +333,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `بسيط_مسار` | `importlib_metadata.SimplePath` | دالة |
 | `بعيد_بروتوكول_خطأ_4` | `httpcore2.RemoteProtocolError` | دالة |
 | `بـ_عنصر` | `ast.withitem` | دالة |
-| `بلا_حركة` | `turtle.no_animation` | دالة |
 | `بلا_خيار_خطأ` | `configparser.NoOptionError` | دالة |
 | `بلا_سطر_جديد` | `curses.nonl` | دالة |
 | `بلا_عملية_2` | `importlib_metadata.noop` | دالة |
@@ -421,17 +406,13 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `تفرّع_tcp_خادم` | `socketserver.ForkingTCPServer` | دالة |
 | `تفرّع_udp_خادم` | `socketserver.ForkingUDPServer` | دالة |
 | `تفرّع_طرفية_وهمية` | `os.forkpty` | دالة |
-| `تفرّع_يونكس_تدفق_خادم` | `socketserver.ForkingUnixStreamServer` | دالة |
-| `تفرّع_يونكس_حزمة_بيانات_خادم` | `socketserver.ForkingUnixDatagramServer` | دالة |
 | `تقويم` | `calendar.Calendar` | دالة |
 | `تقويم_2` | `calendar.calendar` | دالة |
 | `تقويم_تنسيق` | `calendar.format` | دالة |
 | `تقويم_خطأ` | `calendar.error` | دالة |
 | `تقويم_رئيسي` | `calendar.main` | دالة |
-| `تقويم_شهر` | `calendar.Month` | دالة |
 | `تقويم_شهر_2` | `calendar.month` | دالة |
 | `تقويم_وقت_جرينيتش` | `calendar.timegm` | دالة |
-| `تقويم_يوم` | `calendar.Day` | دالة |
 | `تكرار_بحث` | `glob.iglob` | دالة |
 | `تنبيه_وصف` | `ssl.AlertDescription` | دالة |
 | `تنسيق_تحذير` | `warnings.formatwarning` | دالة |
@@ -445,7 +426,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `تهيئة_متغير` | `dataclasses.InitVar` | دالة |
 | `تهيئة_مجموعات` | `os.initgroups` | دالة |
 | `توثيق_بايثون_أنبوب_صفّاح_2` | `pydoc.pipepager` | دالة |
-| `توثيق_بايثون_تنسيق` | `pydoc.Format` | دالة |
 | `توثيق_بايثون_عادي_صفّاح_2` | `pydoc.plainpager` | دالة |
 | `توزيع_أسي` | `random.expovariate` | دالة |
 | `توزيع_باريتو` | `random.paretovariate` | دالة |
@@ -481,7 +461,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `حجة_نوع_خطأ` | `argparse.ArgumentTypeError` | دالة |
 | `حجج_2` | `ast.arguments` | دالة |
 | `حد_مفكّك` | `httplib2.LimitDecoder` | دالة |
-| `حدث_حلقة` | `asyncio.EventLoop` | دالة |
 | `حدث_واصف_ملف` | `os.eventfd` | دالة |
 | `حدث_واصف_ملف_قراءة` | `os.eventfd_read` | دالة |
 | `حدث_واصف_ملف_كتابة` | `os.eventfd_write` | دالة |
@@ -503,7 +482,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `حلل_150` | `ftplib.parse150` | دالة |
 | `حلل_أعلام` | `imaplib.ParseFlags` | دالة |
 | `حلل_قالب` | `sre_parse.parse_template` | دالة |
-| `حلل_معطيات_3` | `pdb.parse_args` | دالة |
 | `حلل_مورد_معرّف_2` | `httplib2.parse_uri` | دالة |
 | `حمّل_2_2` | `tomllib.load` | دالة |
 | `حمّل_3` | `tomllib.loads` | دالة |
@@ -588,7 +566,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `رئيسي_10` | `turtle.home` | دالة |
 | `رئيسي_2_2` | `dis.main` | دالة |
 | `رئيسي_3_2` | `ast.main` | دالة |
-| `رئيسي_4_2` | `symtable.main` | دالة |
 | `رئيسي_5_2` | `webbrowser.main` | دالة |
 | `رئيسي_6_2` | `quopri.main` | دالة |
 | `رئيسي_7_2` | `pdb.main` | دالة |
@@ -604,7 +581,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `رمز_3_2` | `symtable.Symbol` | دالة |
 | `رمز_جدول` | `symtable.SymbolTable` | دالة |
 | `رمز_جدول_مصنع` | `symtable.SymbolTableFactory` | دالة |
-| `رمز_جدول_نوع` | `symtable.SymbolTableType` | دالة |
 | `رمز_معلومة_3` | `tokenize.TokenInfo` | دالة |
 | `زامن_خلفية_2` | `httpcore2.SyncBackend` | دالة |
 | `زد_لييب_خطأ` | `zlib.error` | دالة |
@@ -635,7 +611,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `شهادة_وقت_إلى_ثوانٍ` | `ssl.cert_time_to_seconds` | دالة |
 | `شهر_تقويم` | `calendar.monthcalendar` | دالة |
 | `شهر_مدى` | `calendar.monthrange` | دالة |
-| `شيفرة_نوع_2` | `pdb.CodeType` | دالة |
 | `صدى_2` | `curses.echo` | دالة |
 | `صفّر_2` | `turtle.reset` | دالة |
 | `صفّر_برنامج_وضع` | `curses.reset_prog_mode` | دالة |
@@ -645,7 +620,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `صنف_دالة` | `builtins.classmethod` | دالة |
 | `صنف_موجود_استثناء` | `inspect.ClassFoundException` | دالة |
 | `صياغة_تحذير` | `builtins.SyntaxWarning` | دالة |
-| `ضرب_جمع_مدمج_2` | `math.fma` | دالة |
 | `ضعيف_عيّن_2` | `weakref.WeakSet` | دالة |
 | `ضعيف_مفتاح_قاموس_2` | `weakref.WeakKeyDictionary` | دالة |
 | `ضغط_كائن` | `zlib.compressobj` | دالة |
@@ -661,14 +635,12 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `طابق_قيمة` | `ast.MatchValue` | دالة |
 | `طابق_كـ` | `ast.MatchAs` | دالة |
 | `طابق_نجمة` | `ast.MatchStar` | دالة |
-| `طابور_أوقف_لأسفل` | `asyncio.QueueShutDown` | دالة |
 | `طرفية_حجم` | `os.terminal_size` | دالة |
 | `طويل_اسم` | `curses.longname` | دالة |
 | `عائم_عملية` | `decimal.FloatOperation` | دالة |
 | `عائم_نقطة_خطأ` | `builtins.FloatingPointError` | دالة |
 | `عالج_بحث_ترميز_خطأ` | `builtins.ProcessLookupError` | دالة |
 | `عالج_رموز` | `tabnanny.process_tokens` | دالة |
-| `عالج_معالج_عدد_2` | `os.process_cpu_count` | دالة |
 | `عالج_وقت` | `time.process_time` | دالة |
 | `عالج_وقت_N` | `time.process_time_ns` | دالة |
 | `عامل_2_2` | `ast.operator` | دالة |
@@ -700,7 +672,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `عشوائي_حالة` | `ssl.RAND_status` | دالة |
 | `عشوائي_خلط_2` | `random.shuffle` | دالة |
 | `عشوائي_خيارات_2` | `random.choices` | دالة |
-| `عشوائي_رئيسي` | `random.main` | دالة |
 | `عشوائي_عيّن_الحالة_2` | `random.setstate` | دالة |
 | `عطّل_2` | `gc.disable` | دالة |
 | `عطّل_3` | `faulthandler.disable` | دالة |
@@ -717,10 +688,8 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `عنوان_من` | `ctypes.addressof` | دالة |
 | `عيّن_2` | `ast.Set` | دالة |
 | `عيّن_احجب` | `os.set_blocking` | دالة |
-| `عيّن_افتراضي_خلفية` | `pdb.set_default_backend` | دالة |
 | `عيّن_الحد` | `resource.setrlimit` | دالة |
 | `عيّن_تتبّع` | `bdb.set_trace` | دالة |
-| `عيّن_تتبّع_غير_متزامن` | `pdb.set_trace_async` | دالة |
 | `عيّن_تصحيح` | `gc.set_debug` | دالة |
 | `عيّن_حجم_الجدولة` | `curses.set_tabsize` | دالة |
 | `عيّن_حدث_حلقة_سياسة` | `asyncio.set_event_loop_policy` | دالة |
@@ -729,7 +698,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `غلاف_2` | `curses.wrapper` | دالة |
 | `غير_صالح_سياق` | `decimal.InvalidContext` | دالة |
 | `غير_صالح_عملية` | `decimal.InvalidOperation` | دالة |
-| `غير_صالح_كتابة_خطأ` | `configparser.InvalidWriteError` | دالة |
 | `غير_صالح_منطقة_زمنية_مسار_تحذير` | `zoneinfo.InvalidTZPathWarning` | دالة |
 | `غير_قانوني_شهر_خطأ` | `calendar.IllegalMonthError` | دالة |
 | `غير_قانوني_يوم_الأسبوع_خطأ` | `calendar.IllegalWeekdayError` | دالة |
@@ -747,7 +715,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `غير_متزامن_وهمي_تدفق_2` | `httpcore2.AsyncMockStream` | دالة |
 | `غير_متزامن_وهمي_خلفية_2` | `httpcore2.AsyncMockBackend` | دالة |
 | `غير_مدعوم_بروتوكول_3` | `httpcore2.UnsupportedProtocol` | دالة |
-| `غير_مسمّى_قسم_معطّل_خطأ` | `configparser.UnnamedSectionDisabledError` | دالة |
 | `غيّر_الحجم_وضع` | `turtle.resizemode` | دالة |
 | `غيّر_المالك_2` | `shutil.chown` | دالة |
 | `غيّر_المالك_بواصف` | `os.fchown` | دالة |
@@ -796,7 +763,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `قاعدة_عنصر_3` | `tkinter.BaseWidget` | دالة |
 | `قاعدة_محمّل` | `jinja2.BaseLoader` | دالة |
 | `قاعدة_ناقل` | `asyncio.BaseTransport` | دالة |
-| `قالب_نص_2` | `ast.TemplateStr` | دالة |
 | `قاموس_2_2` | `ast.Dict` | دالة |
 | `قاموس_محمّل_2` | `jinja2.DictLoader` | دالة |
 | `قراءة_2` | `os.read` | دالة |
@@ -852,9 +818,7 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مؤقت_مجلد_2_2` | `tempfile.TemporaryDirectory` | دالة |
 | `مؤقت_ملف_2_2` | `tempfile.TemporaryFile` | دالة |
 | `مؤقّت_معالجة_2` | `asyncio.TimerHandle` | دالة |
-| `مؤقّت_واصف_ملف_إنشاء` | `os.timerfd_create` | دالة |
 | `متتبّع_2_2` | `turtle.tracer` | دالة |
-| `متعدد_سطر_متابعة_خطأ` | `configparser.MultilineContinuationError` | دالة |
 | `متعدد_معالجة_R_اقفل` | `multiprocessing.RLock` | دالة |
 | `متعدد_معالجة_أنبوب` | `multiprocessing.Pipe` | دالة |
 | `متعدد_معالجة_إشارة_مرور` | `multiprocessing.Semaphore` | دالة |
@@ -889,7 +853,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مجرد_حدث_حلقة` | `asyncio.AbstractEventLoop` | دالة |
 | `مجرد_خادم` | `asyncio.AbstractServer` | دالة |
 | `مجلد_إدخال` | `os.DirEntry` | دالة |
-| `مجلد_إدخال_معلومة` | `pathlib.DirEntryInfo` | دالة |
 | `مجموعات_سلسلة_خريطة` | `collections.ChainMap` | دالة |
 | `مجموعة_2_2` | `tokenize.group` | دالة |
 | `مجموعة_مهلة_3` | `httpcore2.PoolTimeout` | دالة |
@@ -905,11 +868,9 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `محليّات` | `builtins.locals` | دالة |
 | `محو_حرف` | `curses.erasechar` | دالة |
 | `محول_خريطة` | `configparser.ConverterMapping` | دالة |
-| `مخزن_أعلام` | `inspect.BufferFlags` | دالة |
 | `مخزن_خطأ` | `builtins.BufferError` | دالة |
 | `مخزَّن_سمة_صنف_3` | `propcache.cached_property` | دالة |
 | `مدى_عشوائي_2` | `random.randrange` | دالة |
-| `مدير_سياق_3_2` | `bdb.contextmanager` | دالة |
 | `مرجع_خطأ` | `builtins.ReferenceError` | دالة |
 | `مرشّح_2` | `curses.filter` | دالة |
 | `مرشّح_تحذيرات` | `warnings.filterwarnings` | دالة |
@@ -925,7 +886,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مستخدم_قاموس` | `collections.UserDict` | دالة |
 | `مستخدم_نص` | `collections.UserString` | دالة |
 | `مستطيل_2` | `cmath.rect` | دالة |
-| `مستقبل_أضف_إلى_مُنتظر_بواسطة` | `asyncio.future_add_to_awaited_by` | دالة |
 | `مستقبل_تحذير` | `builtins.FutureWarning` | دالة |
 | `مسح_إثقال` | `typing.clear_overloads` | دالة |
 | `مسح_إطار` | `traceback.clear_frames` | دالة |
@@ -939,7 +899,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مصفوفة_بايتات` | `builtins.bytearray` | دالة |
 | `معالج_عدد_3` | `multiprocessing.cpu_count` | دالة |
 | `معامل_2` | `ast.Param` | دالة |
-| `معطى_محلّل` | `dis.ArgResolver` | دالة |
 | `معطى_معلومة_2` | `inspect.ArgInfo` | دالة |
 | `مفتاح_خطأ` | `builtins.KeyError` | دالة |
 | `مفتاح_شهادات` | `httplib2.KeyCerts` | دالة |
@@ -956,17 +915,13 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مكتبات_خارجية_اتحاد` | `ctypes.Union` | دالة |
 | `مكتبات_خارجية_بنية` | `ctypes.Structure` | دالة |
 | `مكتبة_التمثيل_تمثيل_2` | `reprlib.repr` | دالة |
-| `مكتبة_مسارات_انسخ_كائناً` | `pathlib.copyfileobj` | دالة |
 | `مكتبة_مسارات_تسلسل` | `pathlib.Sequence` | دالة |
-| `مكتبة_مسارات_غير_مدعوم_عملية` | `pathlib.UnsupportedOperation` | دالة |
-| `مكتبة_مسارات_مسار_معلومة_2` | `pathlib.PathInfo` | دالة |
 | `مكتمل_عالج` | `subprocess.CompletedProcess` | دالة |
 | `مكدس_تأثير` | `dis.stack_effect` | دالة |
 | `مكدس_حجم` | `threading.stack_size` | دالة |
 | `مكدس_كائن` | `pickletools.StackObject` | دالة |
 | `مكسور_أنبوب_خطأ` | `builtins.BrokenPipeError` | دالة |
 | `مكسور_حاجز_خطأ` | `asyncio.BrokenBarrierError` | دالة |
-| `ملء_2` | `turtle.fill` | دالة |
 | `ملء_3` | `turtle.filling` | دالة |
 | `ملء_لون` | `turtle.fillcolor` | دالة |
 | `ملف_تجزئة_2` | `importlib_metadata.FileHash` | دالة |
@@ -982,7 +937,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `ملف_مضغوط_مسار` | `zipfile.Path` | دالة |
 | `ملف_موجود_خطأ` | `builtins.FileExistsError` | دالة |
 | `منبّه` | `signal.alarm` | دالة |
-| `منحة_PT` | `os.grantpt` | دالة |
 | `منطقة_زمنية_2_2` | `imaplib.timezone` | دالة |
 | `منطقة_معلومة_لا_موجود_خطأ` | `zoneinfo.ZoneInfoNotFoundError` | دالة |
 | `مهلة_استثناء_3` | `httpcore2.TimeoutException` | دالة |
@@ -1009,7 +963,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `مُعلّق_إهجار_تحذير` | `builtins.PendingDeprecationWarning` | دالة |
 | `مُنسَّق_قيمة` | `ast.FormattedValue` | دالة |
 | `مُنهِي` | `turtle.Terminator` | دالة |
-| `مُهجَّر_2_2` | `pdb.deprecated` | دالة |
 | `نافذة_2` | `curses.window` | دالة |
 | `نافذة_ارتفاع` | `turtle.window_height` | دالة |
 | `نافذة_عرض` | `turtle.window_width` | دالة |
@@ -1021,7 +974,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `نسبي_مورد_معرّف_خطأ` | `httplib2.RelativeURIError` | دالة |
 | `نسخ_3` | `copy.copy` | دالة |
 | `نسخ_خطأ` | `copy.Error` | دالة |
-| `نسخ_معلومة` | `pathlib.copy_info` | دالة |
 | `نسخ_ملف_مدى` | `os.copy_file_range` | دالة |
 | `نسخ_موضع` | `ast.copy_location` | دالة |
 | `نشط_عدد` | `threading.activeCount` | دالة |
@@ -1074,9 +1026,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `نوع_تجاهل` | `ast.TypeIgnore` | دالة |
 | `نوع_تجاهل_2` | `ast.type_ignore` | دالة |
 | `نوع_خطأ` | `builtins.TypeError` | دالة |
-| `نوع_متغير_2_2` | `ast.TypeVar` | دالة |
-| `نوع_متغير_صف_2_2` | `ast.TypeVarTuple` | دالة |
-| `نوع_معامل` | `ast.type_param` | دالة |
 | `هرب_2_2` | `markupsafe.escape` | دالة |
 | `هرب_فك_ترميز` | `codecs.escape_decode` | دالة |
 | `هرب_مُنسّق_2` | `markupsafe.EscapeFormatter` | دالة |
@@ -1084,8 +1033,6 @@ pip install annotated_types anyio cffi charset_normalizer python-dotenv fire h11
 | `هو_فحص_دعم` | `lzma.is_check_supported` | دالة |
 | `هو_لا` | `operator.is_not` | دالة |
 | `هو_لا_2` | `ast.IsNot` | دالة |
-| `هو_لا_شيء` | `operator.is_none` | دالة |
-| `هو_لا_لا_شيء` | `operator.is_not_none` | دالة |
 | `هو_مُفعّل_2` | `faulthandler.is_enabled` | دالة |
 | `هو_نسخة` | `builtins.isinstance` | دالة |
 | `هو_واصف_دالة` | `inspect.ismethoddescriptor` | دالة |
